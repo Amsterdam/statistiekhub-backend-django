@@ -63,8 +63,8 @@ def test_pre_import_rejects_deprecated_measure():
         pre_import(df=df)
 
     messages = [message for error in exc_info.value.error_list for message in error.messages]
-    assert any("Deprecated measures are not allowed" in message for message in messages)
-    assert any("OLD_VAR" in message for message in messages)
+    # only message should be about deprecated measures
+    assert messages == ["Deprecated measures are not allowed: OLD_VAR"]
 
 
 @pytest.mark.django_db

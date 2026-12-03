@@ -223,10 +223,11 @@ def pre_import(df: DataFrame):
     except MissingValues as e:
         errors.append(str(e))
 
-    try:
-        _check_measure_temporal_dimension_type_matches(df=df)
-    except MisMatchTypes as e:
-        errors.append(str(e))
+    if not errors:
+        try:
+            _check_measure_temporal_dimension_type_matches(df=df)
+        except MisMatchTypes as e:
+            errors.append(str(e))
 
     if errors:
         raise ValidationError(errors)
