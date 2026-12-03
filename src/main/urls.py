@@ -33,7 +33,7 @@ urlpatterns += [
 ]
 
 urlpatterns += [
-    path("login/", auth.oidc_login),
-    path("oidc/", include("mozilla_django_oidc.urls")),
+    # path("login/", auth.oidc_login),
+    # path("oidc/", include("mozilla_django_oidc.urls")),
     path("", admin.site.urls),
 ]
