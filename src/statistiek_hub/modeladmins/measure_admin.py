@@ -184,7 +184,7 @@ class MeasureAdmin(ImportExportFormatsMixin, CheckPermissionUserMixin, admin.Mod
         return list(dict.fromkeys(readonly_fields))
 
     def get_readonly_fields(self, request, obj=None):
-        if obj and obj.deprecated:
+        if obj and self.model.objects.filter(pk=obj.pk, deprecated=True).exists():
             return self._get_deprecated_readonly_fields()
         if obj:
             return ["name"]
