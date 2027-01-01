@@ -8,7 +8,7 @@ amqp==5.4.2
     # via kombu
 amsterdam-django-oidc==0.2.4
     # via -r requirements.in
-asgiref==3.13.0
+asgiref==3.14.0
     # via django
 azure-core==1.41.0
     # via
@@ -20,7 +20,7 @@ azure-core==1.41.0
     #   azure-storage-blob
     #   azure-storage-queue
     #   django-storages
-azure-identity==1.27.0
+azure-identity==1.27.1
     # via -r requirements.in
 azure-keyvault==4.2.0
     # via -r requirements.in
@@ -36,7 +36,7 @@ azure-storage-blob==12.27.1
     # via
     #   -r requirements.in
     #   django-storages
-azure-storage-queue==12.18.1
+azure-storage-queue==12.18.2
     # via -r requirements.in
 billiard==4.3.2
     # via celery
@@ -89,7 +89,7 @@ django-csp==4.0
     # via -r requirements.in
 django-db-views==0.1.14
     # via -r requirements.in
-django-import-export[pandas,xlsx]==4.4.6
+django-import-export[pandas,xlsx]==4.4.8
     # via -r requirements.in
 django-leaflet==0.34.0
     # via -r requirements.in
@@ -99,9 +99,9 @@ et-xmlfile==2.0.0
     # via openpyxl
 googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-grpc
-grpcio==1.85.4
+grpcio==1.86.1
     # via opentelemetry-exporter-otlp-proto-grpc
-idna==3.20
+idna==3.22
     # via requests
 isodate==0.7.2
     # via
@@ -114,13 +114,13 @@ kombu==5.7.0
     # via celery
 mozilla-django-oidc==5.0.2
     # via amsterdam-django-oidc
-msal==1.39.0
+msal==1.40.0
     # via
     #   azure-identity
     #   msal-extensions
 msal-extensions==1.3.1
     # via azure-identity
-numpy==2.5.5
+numpy==2.6.0
     # via pandas
 openpyxl==3.1.5
     # via tablib
@@ -199,7 +199,7 @@ pandas==3.1.1
     #   tablib
 prompt-toolkit==3.0.53
     # via click-repl
-protobuf==7.36.2
+protobuf==7.37.1
     # via
     #   googleapis-common-protos
     #   opentelemetry-proto
@@ -248,7 +248,7 @@ typing-extensions==4.16.0
     #   opentelemetry-semantic-conventions
 tzlocal==5.4.5
     # via celery
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 uwsgi==2.0.31
     # via -r requirements.in
@@ -257,7 +257,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via prompt-toolkit
 wrapt==2.5.2
     # via
